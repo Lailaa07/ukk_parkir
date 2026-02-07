@@ -1,0 +1,32 @@
+{
+  "name": "parkir-backend",
+  "version": "1.0.0",
+  "description": "Backend untuk Sistem Parkir - Express.js + MySQL",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "parkir",
+    "parking",
+    "backend",
+    "mysql"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "moment": "^2.30.1",
+    "moment-timezone": "^0.5.48",
+    "mysql2": "^3.6.0"
+  },
+  "devDependencies": {
+    "axios": "^1.13.4",
+    "nodemon": "^3.0.1"
+  }
+}
